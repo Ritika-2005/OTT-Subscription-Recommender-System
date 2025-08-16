@@ -1,0 +1,1 @@
+SELECT * FROM netflix LIMIT 5;
